@@ -1,18 +1,31 @@
-👋 Hi, I'm Philip Carr
 
-**Geospatial AI Engineer | Machine Learning | Remote Sensing | Python**
+# Philip Carr
 
-I build machine learning systems that turn satellite imagery and large-scale spatial data into real-world insights for agriculture, infrastructure, and emergency services.
+**Machine Learning | Computer Vision | Geospatial Systems**
 
----
+M.S. in Computer Science with professional experience developing machine learning pipelines, computer vision models, and automated spatial data systems.
 
-🚀 Featured Projects
+My work focuses on satellite imagery, large-scale asset classification, cloud-based ML workflows, and spatial data engineering.
 
-🌾 Potato Crop Detection
+## Selected Projects
+
+### Agricultural Computer Vision
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+Developed deep learning workflows for agricultural crop classification using multispectral and radar satellite imagery.
+
+- Semantic segmentation and temporal classification
+- Multitemporal satellite imagery processing
+- Training data generation and preprocessing
+- Model benchmarking using F1, IoU, precision, and recall
+
+**Technologies:** Python, PyTorch, U-Net, PSETAE, ArcGIS, Rasterio
 
 </td>
-
-<td width="45%" valign="top" align="center">
+<td width="45%" valign="top">
 
 <img src="https://github.com/user-attachments/assets/b4a94d79-7509-4391-82ef-fd8ad1dcbbe9" width="100%"/>
 
@@ -20,23 +33,23 @@ I build machine learning systems that turn satellite imagery and large-scale spa
 </tr>
 </table>
 
-Deep learning pipeline for identifying potato fields from satellite imagery.
+### Earth Observation Foundation Model
 
-**Tech:** Python · PyTorch · U-Net · PSETAE · ArcGIS
+<table>
+<tr>
+<td width="55%" valign="top">
 
-* Multi-date RGB multi-dimensional imagery
-* Temporal modeling
-* Semantic segmentation
-* F1 and mIoU evaluation
+Fine-tuned satellite imagery foundation models for downstream computer vision and spatial prediction tasks.
 
-<br clear="right"/>
+- Self-supervised representation learning
+- Vision Transformers and masked autoencoders
+- Building-footprint semantic segmentation
+- Cloud-based training and model evaluation
 
----
+**Technologies:** PyTorch, SatMAE, Transformers, Google Cloud, Rasterio
 
-🛰️ SatMAE Research
 </td>
-
-<td width="45%" valign="top" align="center">
+<td width="45%" valign="top">
 
 <img src="https://github.com/user-attachments/assets/52d24172-c09d-47ed-b4e7-14d72b456f05" width="100%"/>
 
@@ -44,23 +57,47 @@ Deep learning pipeline for identifying potato fields from satellite imagery.
 </tr>
 </table>
 
-Research into self-supervised learning for remote sensing imagery.
+### Real-Time Data Engineering Pipeline
 
-**Tech:** PyTorch · Transformers · SatMAE
+Developed a containerized streaming architecture for processing flight telemetry and weather data.
 
-* Masked autoencoders
-* Satellite feature learning
-* Foundation models for GeoAI
+- Real-time data ingestion using Apache Kafka
+- Distributed feature processing using PySpark
+- Rolling-window anomaly detection
+- SQL transformation models and analytical storage
 
-<br clear="right"/>
+**Technologies:** Docker, Kafka, PySpark, dbt, AWS Redshift
 
----
+### Autonomous Robot Perception
 
- 🚑 EMS Analytics
+Developed an embedded perception system integrating LiDAR and thermal sensor measurements for autonomous navigation.
+
+- Concurrent sensor processing using FreeRTOS
+- Real-time obstacle and hazard detection
+- Autonomous motor control
+- Python-based telemetry and visualization
+
+**Technologies:** Python, C/C++, FreeRTOS, ROS 2, Linux
+
+[View Repository](https://github.com/FillCarr/Autonomous-Arduino-RC-Car-Lidar-Thermal-Sensors-)
+
+### Emergency Services Analytics
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+Developed enterprise spatial analytics and automated workflows supporting emergency services and public infrastructure.
+
+- Spatial data engineering
+- Asset classification and optimization
+- Spatial clustering and network analysis
+- Enterprise workflow automation
+
+**Technologies:** Python, SQL, ArcGIS, ArcPy
 
 </td>
-
-<td width="45%" valign="top" align="center">
+<td width="45%" valign="top">
 
 <img src="https://github.com/user-attachments/assets/31afb790-7fa6-4a23-92f7-f2423886503e" width="100%"/>
 
@@ -72,42 +109,27 @@ Research into self-supervised learning for remote sensing imagery.
 </tr>
 </table>
 
-Enterprise GIS analytics and automation supporting emergency services.
+## Technical Expertise
 
-**Tech:** Python · ArcGIS · SQL
+**Languages:** Python, SQL, C/C++
 
-* Workflow automation
-* Asset optimization
-* Geospatial analytics
-* K-means clustering
+**Machine Learning and Computer Vision:** PyTorch, TensorFlow, scikit-learn, ViT, SatMAE, Mask R-CNN, U-Net, PSETAE
 
-<br clear="right"/>
+**Cloud and Data Engineering:** AWS, SageMaker, Lambda, S3, Google Cloud, Kafka, PySpark, dbt, Redshift
 
----
+**Software Engineering:** Git, Docker, Linux, REST APIs, FreeRTOS, ROS 2
 
-🛠️ Skills
+**Geospatial Systems:** PostGIS, Rasterio, GDAL, GeoPandas, ArcGIS, LiDAR, SAR
 
-* Python
-* SQL
-* PyTorch
-* TensorFlow
-* ArcGIS Pro
-* ArcPy
-* GeoPandas
-* Rasterio
-* GDAL
-* xarray
-* SATMAE
-* Transformers
-* U-Net
-* PSETAE
-* Remote Sensing
-* Computer Vision
+## Education
 
----
+**University of Massachusetts Dartmouth**  
+Master of Science in Computer Science
 
-📫 Connect
+**University of Connecticut**  
+Graduate Certificate in Geographic Information Systems  
+Bachelor of Arts in Urban and Community Studies
 
-* 💼 [LinkedIn](https://www.linkedin.com/in/philip-carr/)
+## Contact
 
-> Building production-ready GeoAI solutions with machine learning and satellite imagery.
+[LinkedIn](https://www.linkedin.com/in/philip-carr/) | [Email](mailto:philip.carr.central@gmail.com)
