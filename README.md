@@ -68,6 +68,8 @@ Developed a containerized streaming architecture for processing flight telemetry
 
 **Technologies:** Docker, Kafka, PySpark, dbt, AWS Redshift
 
+[View Repository](https://github.com/FillCarr/kafka-postgres-spark-redshift-s3)
+
 ### Autonomous Robot Perception
 
 Developed an embedded perception system integrating LiDAR and thermal sensor measurements for autonomous navigation.
@@ -79,7 +81,7 @@ Developed an embedded perception system integrating LiDAR and thermal sensor mea
 
 **Technologies:** Python, C/C++, FreeRTOS, ROS 2, Linux
 
-[View Repository](https://github.com/FillCarr/Autonomous-Arduino-RC-Car-Lidar-Thermal-Sensors-)
+[View Repository](https://github.com/FillCarr/arm-cortexr4)
 
 ### Emergency Services Analytics
 
